@@ -48,6 +48,7 @@ sudo gedit host_config.h
 ```
 
 Change line 119 from:
+
 `#if __GNUC__ > 6`
 
 to
